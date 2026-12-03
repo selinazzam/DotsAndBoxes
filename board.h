@@ -15,10 +15,8 @@ void displayBoard(const Board *board);
 int isValidMove(const Board *board, int r1, int c1, int r2, int c2);
 int drawLine(Board *board, int r1, int c1, int r2, int c2);
 int claimCompletedBoxes(Board *board, char player);
-
+int countBoxSides(const Board *board, int r, int c);
 int isBoardFull(const Board *board);
-
 int getScore(const Board *board, char player);
 
 #endif
-

@@ -150,6 +150,14 @@ int claimCompletedBoxes(Board *board, char player) {
 
     return count;
 }
+/* How many of the 4 sides of box (r, c) are already drawn? (0 to 4) */
+int countBoxSides(const Board *board, int r, int c) {
+    return board->horizontal[r][c] +
+           board->horizontal[r + 1][c] +
+           board->vertical[r][c] +
+           board->vertical[r][c + 1];
+}
+
 int isBoardFull(const Board *board) {
     int i, j;
     for (i = 0; i < ROWS; i++)
