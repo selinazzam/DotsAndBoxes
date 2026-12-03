@@ -9,4 +9,4 @@ dots: main.c game.c board.c game.h board.h
 
 
 clean:
-	rm -f dots test_board *.o
+	rm -f dots *.o
